@@ -1,0 +1,6 @@
+export declare class UpdateUserDto {
+    name?: string;
+    phone?: string;
+    password?: string;
+    address?: string;
+}

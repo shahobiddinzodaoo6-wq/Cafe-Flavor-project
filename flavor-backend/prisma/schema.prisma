@@ -1,0 +1,103 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  ADMIN
+  CLIENT
+}
+
+enum DeliveryType {
+  DELIVERY
+  PICKUP
+}
+
+enum OrderStatus {
+  PENDING
+  PREPARING
+  READY
+  DELIVERED
+}
+
+model User {
+  id       Int     @id @default(autoincrement())
+  name     String
+  phone    String  @unique
+  password String
+  address  String?
+  role     UserRole @default(CLIENT)
+  orders   Order[]
+
+  @@map("users")
+}
+
+model Category {
+  id       Int       @id @default(autoincrement())
+  name     String    @unique
+  products Product[]
+
+  @@map("categories")
+}
+
+model Product {
+  id          Int         @id @default(autoincrement())
+  name        String
+  description String?
+  price       Float
+  imageUrl    String?
+  categoryId  Int
+  category    Category    @relation(fields: [categoryId], references: [id])
+  orderItems  OrderItem[]
+
+  @@map("products")
+}
+
+model Ingredient {
+  id                  Int                  @id @default(autoincrement())
+  name                String
+  price               Float
+  orderItemIngredients OrderItemIngredient[]
+
+  @@map("ingredients")
+}
+
+model Order {
+  id           Int          @id @default(autoincrement())
+  userId       Int
+  user         User         @relation(fields: [userId], references: [id])
+  totalAmount  Float
+  deliveryType DeliveryType
+  status       OrderStatus  @default(PENDING)
+  address      String?
+  createdAt    DateTime     @default(now())
+  items        OrderItem[]
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id          Int                  @id @default(autoincrement())
+  orderId     Int
+  order       Order                @relation(fields: [orderId], references: [id])
+  productId   Int
+  product     Product              @relation(fields: [productId], references: [id])
+  quantity    Int
+  price       Float
+  ingredients OrderItemIngredient[]
+
+  @@map("order_items")
+}
+
+model OrderItemIngredient {
+  id           Int        @id @default(autoincrement())
+  orderItemId  Int
+  orderItem    OrderItem  @relation(fields: [orderItemId], references: [id])
+  ingredientId Int
+  ingredient   Ingredient @relation(fields: [ingredientId], references: [id])
+
+  @@map("order_item_ingredients")
+}

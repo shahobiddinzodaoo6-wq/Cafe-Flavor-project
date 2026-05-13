@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem *)",
+      "PowerShell(npm *)",
+      "Bash(Test-Path \"C:\\\\Users\\\\Admin\\\\OneDrive\\\\Desktop\\\\FLAVOR-logo.png\")",
+      "Bash(npm --version)",
+      "Bash(npx create-next-app@latest flavor-frontend --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "PowerShell(taskkill *)",
+      "Bash(npx eslint *)",
+      "Bash(Test-Path *)",
+      "Bash(netstat -ano)",
+      "Bash(findstr \":3001\")",
+      "Bash(ping -n 8 127.0.0.1)",
+      "Bash(ping -n 10 127.0.0.1)",
+      "Bash(findstr \":5432\")",
+      "PowerShell(docker --version 2>&1; docker ps 2>&1)",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"C:\\\\\"\\) 2>&1)",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"C:\\\\Program Files\"\\) 2>&1; [System.IO.Directory]::GetDirectories\\(\"C:\\\\Program Files \\(x86\\)\"\\) 2>&1)",
+      "PowerShell(winget *)",
+      "Bash(npx prisma *)",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:3001/api/auth/register -H 'Content-Type: application/json' -d '{\"name\":\"Test User\",\"phone\":\"+992901234567\",\"password\":\"test123\"}')",
+      "Bash(curl *)"
+    ]
+  }
+}
