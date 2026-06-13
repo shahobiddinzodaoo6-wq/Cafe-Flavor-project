@@ -8,36 +8,36 @@ export declare class UsersController {
         name: string;
         phone: string;
         address: string | null;
-        id: number;
         role: import("@prisma/client").$Enums.UserRole;
+        id: number;
     }[]>;
     findOne(id: number): Promise<{
         name: string;
         phone: string;
         address: string | null;
-        id: number;
         role: import("@prisma/client").$Enums.UserRole;
+        id: number;
     }>;
     create(dto: CreateUserDto): Promise<{
         name: string;
         phone: string;
         address: string | null;
-        id: number;
         role: import("@prisma/client").$Enums.UserRole;
+        id: number;
     }>;
     update(id: number, dto: UpdateUserDto): Promise<{
         name: string;
         phone: string;
         address: string | null;
-        id: number;
         role: import("@prisma/client").$Enums.UserRole;
+        id: number;
     }>;
     remove(id: number): Promise<{
         name: string;
         phone: string;
         password: string;
         address: string | null;
-        id: number;
         role: import("@prisma/client").$Enums.UserRole;
+        id: number;
     }>;
 }

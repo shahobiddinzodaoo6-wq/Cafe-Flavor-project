@@ -9,8 +9,8 @@ export declare class AuthController {
             name: string;
             phone: string;
             address: string | null;
-            id: number;
             role: import("@prisma/client").$Enums.UserRole;
+            id: number;
         };
         access_token: string;
     }>;
@@ -19,8 +19,8 @@ export declare class AuthController {
             name: string;
             phone: string;
             address: string | null;
-            id: number;
             role: import("@prisma/client").$Enums.UserRole;
+            id: number;
         };
         access_token: string;
     }>;

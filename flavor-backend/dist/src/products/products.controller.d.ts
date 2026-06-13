@@ -10,9 +10,9 @@ export declare class ProductsController {
             id: number;
         };
     } & {
-        description: string | null;
         name: string;
         id: number;
+        description: string | null;
         price: number;
         imageUrl: string | null;
         categoryId: number;
@@ -23,9 +23,9 @@ export declare class ProductsController {
             id: number;
         };
     } & {
-        description: string | null;
         name: string;
         id: number;
+        description: string | null;
         price: number;
         imageUrl: string | null;
         categoryId: number;
@@ -36,9 +36,9 @@ export declare class ProductsController {
             id: number;
         };
     } & {
-        description: string | null;
         name: string;
         id: number;
+        description: string | null;
         price: number;
         imageUrl: string | null;
         categoryId: number;
@@ -49,17 +49,17 @@ export declare class ProductsController {
             id: number;
         };
     } & {
-        description: string | null;
         name: string;
         id: number;
+        description: string | null;
         price: number;
         imageUrl: string | null;
         categoryId: number;
     }>;
     remove(id: number): Promise<{
-        description: string | null;
         name: string;
         id: number;
+        description: string | null;
         price: number;
         imageUrl: string | null;
         categoryId: number;

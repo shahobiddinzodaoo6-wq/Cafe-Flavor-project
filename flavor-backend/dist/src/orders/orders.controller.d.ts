@@ -12,14 +12,6 @@ export declare class OrdersController {
             id: number;
         };
         items: ({
-            product: {
-                description: string | null;
-                name: string;
-                id: number;
-                price: number;
-                imageUrl: string | null;
-                categoryId: number;
-            };
             ingredients: ({
                 ingredient: {
                     name: string;
@@ -31,6 +23,14 @@ export declare class OrdersController {
                 ingredientId: number;
                 orderItemId: number;
             })[];
+            product: {
+                name: string;
+                id: number;
+                description: string | null;
+                price: number;
+                imageUrl: string | null;
+                categoryId: number;
+            };
         } & {
             id: number;
             price: number;
@@ -54,14 +54,6 @@ export declare class OrdersController {
             id: number;
         };
         items: ({
-            product: {
-                description: string | null;
-                name: string;
-                id: number;
-                price: number;
-                imageUrl: string | null;
-                categoryId: number;
-            };
             ingredients: ({
                 ingredient: {
                     name: string;
@@ -73,6 +65,14 @@ export declare class OrdersController {
                 ingredientId: number;
                 orderItemId: number;
             })[];
+            product: {
+                name: string;
+                id: number;
+                description: string | null;
+                price: number;
+                imageUrl: string | null;
+                categoryId: number;
+            };
         } & {
             id: number;
             price: number;
@@ -96,14 +96,6 @@ export declare class OrdersController {
             id: number;
         };
         items: ({
-            product: {
-                description: string | null;
-                name: string;
-                id: number;
-                price: number;
-                imageUrl: string | null;
-                categoryId: number;
-            };
             ingredients: ({
                 ingredient: {
                     name: string;
@@ -115,6 +107,14 @@ export declare class OrdersController {
                 ingredientId: number;
                 orderItemId: number;
             })[];
+            product: {
+                name: string;
+                id: number;
+                description: string | null;
+                price: number;
+                imageUrl: string | null;
+                categoryId: number;
+            };
         } & {
             id: number;
             price: number;
@@ -138,14 +138,6 @@ export declare class OrdersController {
             id: number;
         };
         items: ({
-            product: {
-                description: string | null;
-                name: string;
-                id: number;
-                price: number;
-                imageUrl: string | null;
-                categoryId: number;
-            };
             ingredients: ({
                 ingredient: {
                     name: string;
@@ -157,6 +149,14 @@ export declare class OrdersController {
                 ingredientId: number;
                 orderItemId: number;
             })[];
+            product: {
+                name: string;
+                id: number;
+                description: string | null;
+                price: number;
+                imageUrl: string | null;
+                categoryId: number;
+            };
         } & {
             id: number;
             price: number;
@@ -180,14 +180,6 @@ export declare class OrdersController {
             id: number;
         };
         items: ({
-            product: {
-                description: string | null;
-                name: string;
-                id: number;
-                price: number;
-                imageUrl: string | null;
-                categoryId: number;
-            };
             ingredients: ({
                 ingredient: {
                     name: string;
@@ -199,6 +191,14 @@ export declare class OrdersController {
                 ingredientId: number;
                 orderItemId: number;
             })[];
+            product: {
+                name: string;
+                id: number;
+                description: string | null;
+                price: number;
+                imageUrl: string | null;
+                categoryId: number;
+            };
         } & {
             id: number;
             price: number;
