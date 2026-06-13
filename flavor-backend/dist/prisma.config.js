@@ -13,3 +13,4 @@ exports.default = (0, config_1.defineConfig)({
     },
 });
 //# sourceMappingURL=prisma.config.js.map
+
